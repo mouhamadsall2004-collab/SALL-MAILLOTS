@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SALL MAILLOTS : boutique de maillots de football à Dakar. Clubs, sélections nationales et modèles rétro. Commandez sur WhatsApp.">
+  <title>SALL MAILLOTS | Boutique de maillots de football</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <header class="header" id="top">
+    <div class="container nav-container">
+      <a href="#accueil" class="logo" aria-label="SALL MAILLOTS - Accueil">
+        <span class="logo-mark">
+          <span>S</span>
+          <span class="logo-slash">/</span>
+          <span>M</span>
+        </span>
+        
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#accueil" class="nav-link active">Accueil</a>
+        <a href="#collection" class="nav-link">Collection</a>
+        <a href="#apropos" class="nav-link">À propos</a>
+        <a href="#commande" class="nav-link">Commander</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#collection" class="nav-cta">Voir les maillots</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================
+         ACCUEIL — sans image, belles phrases
+         ============================================ -->
+    <section class="hero" id="accueil">
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <span class="eyebrow"><i class="bi bi-stars"></i> LA BOUTIQUE DES VRAIS PASSIONNÉS</span>
+          <h1>
+            Le maillot que vous portez<br>
+            raconte <span>votre histoire.</span>
+          </h1>
+
+          <p class="hero-lead">
+            Chez SALL MAILLOTS, chaque maillot est une déclaration.
+            Une déclaration d'amour à votre club, à votre sélection,
+            à ces couleurs qui font battre votre cœur depuis toujours.
+          </p>
+
+          <p class="hero-sub">
+            Des grands clubs aux sélections nationales, en passant par les
+            modèles rétro qui ont marqué des générations — trouvez le maillot
+            qui vous ressemble, et commandez-le en quelques secondes sur WhatsApp.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#collection" class="btn btn-primary">
+              Découvrir la collection <i class="bi bi-arrow-right"></i>
+            </a>
+            <a href="#commande" class="btn btn-outline">
+              Commander maintenant
+            </a>
+          </div>
+
+          <div class="hero-quote">
+            <i class="bi bi-quote"></i>
+            <p>
+              « Le football n'est pas qu'un sport. C'est une émotion qui se porte sur les épaules. »
+            </p>
+          </div>
+
+          <div class="hero-bottom">
+            <div class="hero-stat">
+              <strong id="heroProductCount">15+</strong>
+              <span>Modèles disponibles</span>
+            </div>
+            <div class="hero-stat">
+              <strong>100%</strong>
+              <span>Passion football</span>
+            </div>
+            <div class="hero-stat">
+              <strong>24h/24</strong>
+              <span>Commandes WhatsApp</span>
+            </div>
+            <div class="hero-stat">
+              <strong>Dakar</strong>
+              <span>Yeumbeul, Sénégal</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bandeau informations -->
+    <section class="info-strip">
+      <div class="container info-grid">
+
+        <div class="info-item">
+          <i class="bi bi-grid-3x3-gap-fill"></i>
+          <div>
+            <strong>Large choix</strong>
+            <span>Clubs, sélections et rétro</span>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <i class="bi bi-whatsapp"></i>
+          <div>
+            <strong>Commande facile</strong>
+            <span>Directement sur WhatsApp</span>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <i class="bi bi-cash-coin"></i>
+          <div>
+            <strong>Prix affichés</strong>
+            <span>En francs CFA</span>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <i class="bi bi-geo-alt-fill"></i>
+          <div>
+            <strong>Basés à Dakar</strong>
+            <span>Yeumbeul, Sénégal</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================
+         COLLECTION
+         ============================================ -->
+    <section class="section collection-section" id="collection">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="section-tag">NOS MODÈLES</span>
+          <h2>Découvrez notre <span>collection</span></h2>
+          <p>
+            Des maillots pour représenter votre club ou votre sélection préférée.
+            Choisissez votre modèle et passez commande.
+          </p>
+        </div>
+
+        <div class="collection-toolbar reveal">
+          <div class="search-box">
+            <i class="bi bi-search"></i>
+            <input type="search" id="searchInput" placeholder="Rechercher un maillot..." aria-label="Rechercher un maillot">
+          </div>
+
+          <div class="filter-buttons" id="filterButtons">
+            <button class="filter-btn active" data-filter="all">Tous</button>
+            <button class="filter-btn" data-filter="club">Clubs</button>
+            <button class="filter-btn" data-filter="selection">Sélections</button>
+            <button class="filter-btn" data-filter="retro">Rétro</button>
+          </div>
+        </div>
+
+        <!-- Grille générée à partir des maillots ci-dessous -->
+        <div class="products-grid" id="productsGrid"></div>
+
+        <p class="no-products" id="noProducts" hidden>
+          Aucun maillot ne correspond à votre recherche.
+        </p>
+
+        <!-- ============================================
+             DONNÉES DES MAILLOTS — avec de vraies balises <img>
+             
+             Chaque <article class="product-seed"> contient :
+               - data-name     : nom du maillot
+               - data-category : club | selection | retro
+               - data-price    : prix en FCFA
+               - data-badge    : texte du badge
+               - <img src="..."> : L'IMAGE DU MAILLOT
+             
+             Pour ajouter une image, modifiez simplement l'attribut
+             src de la balise <img> :
+               - URL distante   : https://exemple.com/mon-maillot.jpg
+               - Chemin local   : images/mon-maillot.jpg
+               - Base64         : data:image/jpeg;base64,...
+             ============================================ -->
+        <div class="product-seeds" hidden aria-hidden="true">
+
+          <article class="product-seed"
+            data-name="Real Madrid"
+            data-category="club"
+            data-price="15000"
+            data-badge="Club">
+            <img src="images/Real Madrid Domicile.jpeg" alt="Maillot Real Madrid">
+          </article>
+
+          <article class="product-seed"
+            data-name="FC Barcelone"
+            data-category="club"
+            data-price="15000"
+            data-badge="Club">
+            <img src="images/FC Barcelone Extérieur.jpeg" alt="Maillot FC Barcelone">
+          </article>
+
+          <article class="product-seed"
+            data-name="Paris Saint-Germain"
+            data-category="club"
+            data-price="15000"
+            data-badge="Club">
+            <img src="images/PSG Domicile.jpeg" alt="Maillot Paris Saint-Germain">
+          </article>
+
+          <article class="product-seed"
+            data-name="Manchester City"
+            data-category="club"
+            data-price="14000"
+            data-badge="Club">
+            <img src="images/Manchester City.jpeg" alt="Maillot Manchester City">
+          </article>
+
+          <article class="product-seed"
+            data-name="Liverpool"
+            data-category="club"
+            data-price="15000"
+            data-badge="Club">
+            <img src="images/Liverpool Domicile.jpeg" alt="Maillot Liverpool">
+          </article>
+
+          <article class="product-seed"
+            data-name="Arsenal"
+            data-category="club"
+            data-price="15000"
+            data-badge="Club">
+            <img src="images/Arsenal.jpeg" alt="Maillot Arsenal">
+          </article>
+
+          <article class="product-seed"
+            data-name="Chelsea"
+            data-category="club"
+            data-price="14000"
+            data-badge="Club">
+            <img src="images/Chelsea.jpeg" alt="Maillot Chelsea">
+          </article>
+
+          <article class="product-seed"
+            data-name="Bayern Munich"
+            data-category="club"
+            data-price="15000"
+            data-badge="Club">
+            <img src="images/Bayern Munich.jpeg" alt="Maillot Bayern Munich">
+          </article>
+
+          <article class="product-seed"
+            data-name="Sénégal"
+            data-category="selection"
+            data-price="12000"
+            data-badge="Sélection">
+            <img src="images/Sénégal Domicile.jpeg" alt="Maillot Sénégal">
+          </article>
+
+          <article class="product-seed"
+            data-name="France"
+            data-category="selection"
+            data-price="14000"
+            data-badge="Sélection">
+            <img src="images/France.jpg" alt="Maillot France">
+          </article>
+
+          <article class="product-seed"
+            data-name="Brésil"
+            data-category="selection"
+            data-price="14000"
+            data-badge="Sélection">
+            <img src="images/Brésil Domicile.jpeg" alt="Maillot Brésil">
+          </article>
+
+          <article class="product-seed"
+            data-name="Argentine"
+            data-category="selection"
+            data-price="14000"
+            data-badge="Sélection">
+            <img src="images/Argentine Coupe du Monde.jpeg" alt="Maillot Argentine">
+          </article>
+
+          <article class="product-seed"
+            data-name="Real Madrid Rétro"
+            data-category="retro"
+            data-price="18000"
+            data-badge="Rétro">
+            <img src="images/Real Madrid Rétro.jpg" alt="Maillot Real Madrid Rétro">
+          </article>
+
+          <article class="product-seed"
+            data-name="AC Milan Rétro"
+            data-category="retro"
+            data-price="18000"
+            data-badge="Rétro">
+            <img src="images/AC Milan Rétro.jpeg" alt="Maillot AC Milan Rétro">
+          </article>
+
+          <article class="product-seed"
+            data-name="Barcelone Rétro"
+            data-category="retro"
+            data-price="18000"
+            data-badge="Rétro">
+            <img src="images/Barcelone Rétro.jpeg" alt="Maillot Barcelone Rétro">
+          </article>
+
+          <article class="product-seed"
+            data-name="PSG Rétro"
+            data-category="retro"
+            data-price="18000"
+            data-badge="Rétro">
+            <img src="images/PSG Rétro.jpeg" alt="Maillot PSG Rétro">
+          </article>
+
+        </div>
+
+        <!-- Bouton admin discret -->
+        <div class="admin-trigger-wrap">
+          <button class="admin-trigger" id="adminTrigger" type="button">
+            <i class="bi bi-gear"></i> Gérer la collection
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Marques -->
+    <section class="brands-strip">
+      <div class="container">
+        <p class="brands-label">Les équipes qui font vibrer nos clients</p>
+        <div class="brands-list">
+          <span>Real Madrid</span>
+          <span>FC Barcelone</span>
+          <span>PSG</span>
+          <span>Manchester City</span>
+          <span>Liverpool</span>
+          <span>Arsenal</span>
+          <span>Bayern Munich</span>
+          <span>Sénégal</span>
+          <span>France</span>
+          <span>Brésil</span>
+          <span>Argentine</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pourquoi nous choisir -->
+    <section class="section why-section">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="section-tag">POURQUOI NOUS CHOISIR ?</span>
+          <h2>Une boutique pensée pour <span>les passionnés</span></h2>
+          <p>Ce qui fait la différence chez SALL MAILLOTS.</p>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card reveal">
+            <span class="why-icon"><i class="bi bi-patch-check"></i></span>
+            <h3>Des maillots sélectionnés</h3>
+            <p>Chaque modèle est choisi pour sa qualité et sa fidélité aux couleurs de l'équipe.</p>
+          </article>
+
+          <article class="why-card reveal">
+            <span class="why-icon"><i class="bi bi-lightning-charge"></i></span>
+            <h3>Commande rapide</h3>
+            <p>Un formulaire simple, un message WhatsApp préparé, et votre commande part en quelques secondes.</p>
+          </article>
+
+          <article class="why-card reveal">
+            <span class="why-icon"><i class="bi bi-shield-check"></i></span>
+            <h3>Confirmation avant envoi</h3>
+            <p>Vous vérifiez le récapitulatif avant l'envoi. La commande est confirmée par la boutique.</p>
+          </article>
+
+          <article class="why-card reveal">
+            <span class="why-icon"><i class="bi bi-chat-heart"></i></span>
+            <h3>Un accompagnement humain</h3>
+            <p>Une question sur une taille ou un modèle ? Notre équipe vous répond directement.</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- À propos -->
+    <section class="section about-section" id="apropos">
+      <div class="container about-grid">
+
+        <div class="about-intro reveal">
+          <span class="section-tag">QUI SOMMES-NOUS ?</span>
+          <h2>La passion du football, <span>au cœur de notre boutique.</span></h2>
+          <p>
+            SALL MAILLOTS est une boutique dédiée aux amoureux du football.
+            Nous proposons une sélection de maillots de clubs, de sélections
+            nationales et de modèles rétro.
+          </p>
+          <p>
+            Notre objectif est de vous permettre de trouver facilement le
+            maillot qui représente votre équipe et de passer commande en
+            quelques étapes.
+          </p>
+          <a href="#commande" class="btn btn-primary">
+            Commander maintenant <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="about-details reveal">
+          <div class="about-detail">
+            <span class="about-detail-icon"><i class="bi bi-collection"></i></span>
+            <div>
+              <h3>Un choix de modèles</h3>
+              <p>Des équipes de clubs, des sélections nationales et des maillots rétro.</p>
+            </div>
+          </div>
+
+          <div class="about-detail">
+            <span class="about-detail-icon"><i class="bi bi-chat-dots"></i></span>
+            <div>
+              <h3>Une commande simple</h3>
+              <p>Votre demande est préparée et envoyée directement sur WhatsApp.</p>
+            </div>
+          </div>
+
+          <div class="about-detail">
+            <span class="about-detail-icon"><i class="bi bi-geo-alt"></i></span>
+            <div>
+              <h3>Une boutique à Dakar</h3>
+              <p>Nous sommes situés à Yeumbeul, dans la région de Dakar.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Étapes -->
+    <section class="section steps-section">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="section-tag">COMMENT ÇA MARCHE ?</span>
+          <h2>Commander en <span>3 étapes</span></h2>
+          <p>Un processus simple pour choisir et commander votre maillot.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <span class="step-number">01</span>
+            <div class="step-icon"><i class="bi bi-search"></i></div>
+            <h3>Choisissez votre maillot</h3>
+            <p>Parcourez notre collection et sélectionnez le modèle qui vous plaît.</p>
+          </article>
+
+          <article class="step-card reveal">
+            <span class="step-number">02</span>
+            <div class="step-icon"><i class="bi bi-ui-checks"></i></div>
+            <h3>Remplissez le formulaire</h3>
+            <p>Indiquez votre taille, la quantité et vos coordonnées.</p>
+          </article>
+
+          <article class="step-card reveal">
+            <span class="step-number">03</span>
+            <div class="step-icon"><i class="bi bi-whatsapp"></i></div>
+            <h3>Envoyez votre commande</h3>
+            <p>Votre demande s'ouvre sur WhatsApp pour être envoyée à la boutique.</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Témoignages -->
+    <section class="section testimonials-section">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="section-tag">ILS NOUS FONT CONFIANCE</span>
+          <h2>Ce que disent <span>nos clients</span></h2>
+          <p>Des retours de passionnés qui ont commandé chez SALL MAILLOTS.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal">
+            <div class="testimonial-stars">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <p>« Commande simple et rapide. Le maillot correspondait parfaitement à la description. Je recommande. »</p>
+            <div class="testimonial-author">
+              <span class="testimonial-avatar">M</span>
+              <div>
+                <strong>Moussa D.</strong>
+                <span>Dakar</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="testimonial-stars">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <p>« J'ai trouvé le maillot rétro que je cherchais depuis longtemps. Échange très agréable sur WhatsApp. »</p>
+            <div class="testimonial-author">
+              <span class="testimonial-avatar">A</span>
+              <div>
+                <strong>Aminata S.</strong>
+                <span>Yeumbeul</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="testimonial-stars">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <p>« Prix clairs, taille bien indiquée et livraison rapide. Une boutique de confiance pour les fans de foot. »</p>
+            <div class="testimonial-author">
+              <span class="testimonial-avatar">I</span>
+              <div>
+                <strong>Ibrahima N.</strong>
+                <span>Guédiawaye</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Commande -->
+    <section class="section order-section" id="commande">
+      <div class="container order-grid">
+
+        <div class="order-content reveal">
+          <span class="section-tag">PASSER COMMANDE</span>
+          <h2>Commandez votre <span>maillot préféré.</span></h2>
+          <p>
+            Complétez les informations ci-dessous. Votre commande sera préparée
+            dans un message WhatsApp que vous pourrez vérifier avant de l'envoyer.
+          </p>
+
+          <div class="order-note">
+            <i class="bi bi-info-circle"></i>
+            <p>
+              L'envoi du formulaire ouvre WhatsApp. Votre commande n'est
+              enregistrée qu'après réception et confirmation par la boutique.
+            </p>
+          </div>
+
+          <div class="order-contact">
+            <i class="bi bi-whatsapp"></i>
+            <div>
+              <strong>Une question avant de commander ?</strong>
+              <span>Contactez directement notre équipe.</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="order-form reveal" id="orderForm">
+          <h3>Informations de commande</h3>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="customerName">Nom complet *</label>
+              <input type="text" id="customerName" name="customerName" placeholder="Votre nom" required>
+            </div>
+
+            <div class="form-group">
+              <label for="customerPhone">Téléphone *</label>
+              <input type="tel" id="customerPhone" name="customerPhone" placeholder="Votre numéro" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="customerEmail">Adresse e-mail (facultatif)</label>
+            <input type="email" id="customerEmail" name="customerEmail" placeholder="exemple@email.com">
+          </div>
+
+          <div class="form-group">
+            <label for="productSelect">Choisissez votre maillot *</label>
+            <select id="productSelect" name="productSelect" required>
+              <option value="">Sélectionnez un maillot</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="sizeSelect">Taille *</label>
+              <select id="sizeSelect" name="sizeSelect" required>
+                <option value="">Choisir une taille</option>
+                <option value="S">S</option>
+                <option value="M">M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+                <option value="XXL">XXL</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="quantity">Quantité *</label>
+              <input type="number" id="quantity" name="quantity" min="1" max="20" value="1" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="customerArea">Quartier / Adresse *</label>
+            <input type="text" id="customerArea" name="customerArea" placeholder="Exemple : Yeumbeul, Dakar" required>
+          </div>
+
+          <div class="form-group">
+            <label for="customerMessage">Message complémentaire (facultatif)</label>
+            <textarea id="customerMessage" name="customerMessage" rows="4" placeholder="Une précision sur votre commande..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary submit-btn">
+            Envoyer sur WhatsApp <i class="bi bi-whatsapp"></i>
+          </button>
+
+          <p class="form-legal">
+            Vos informations seront intégrées au message WhatsApp que vous choisissez d'envoyer.
+          </p>
+        </form>
+
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq-section">
+      <div class="container faq-container">
+
+        <div class="section-heading reveal">
+          <span class="section-tag">QUESTIONS FRÉQUENTES</span>
+          <h2>Vous avez des <span>questions ?</span></h2>
+          <p>Voici quelques informations utiles avant de commander.</p>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item">
+            <summary>Comment passer une commande ? <i class="bi bi-plus-lg"></i></summary>
+            <p>Choisissez un maillot, remplissez le formulaire de commande et envoyez le message préparé sur WhatsApp.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Quels moyens utiliser pour commander ? <i class="bi bi-plus-lg"></i></summary>
+            <p>Les commandes sont prises directement par WhatsApp au numéro indiqué sur le site.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Les prix sont-ils affichés en FCFA ? <i class="bi bi-plus-lg"></i></summary>
+            <p>Oui. Tous les prix affichés sur la boutique sont indiqués en francs CFA.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Où se trouve la boutique ? <i class="bi bi-plus-lg"></i></summary>
+            <p>La boutique est située à Yeumbeul, dans la région de Dakar, au Sénégal.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Puis-je commander plusieurs maillots à la fois ? <i class="bi bi-plus-lg"></i></summary>
+            <p>Oui. Indiquez la quantité souhaitée dans le formulaire. Pour des modèles différents, vous pouvez passer plusieurs commandes ou préciser votre demande dans le message complémentaire.</p>
+          </details>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section newsletter-section">
+      <div class="container newsletter-container reveal">
+        <div class="newsletter-content">
+          <span class="section-tag">RESTEZ INFORMÉ</span>
+          <h2>Les nouveaux maillots, <span>avant tout le monde.</span></h2>
+          <p>Laissez votre e-mail et recevez nos nouveautés et offres spéciales.</p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Votre adresse e-mail" required aria-label="Votre adresse e-mail">
+          <button type="submit" class="btn btn-primary">
+            S'inscrire <i class="bi bi-send"></i>
+          </button>
+        </form>
+        <p class="newsletter-legal">
+          Nous ne partageons jamais votre e-mail. Vous pouvez vous désinscrire à tout moment.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="section-tag">RESTONS EN CONTACT</span>
+          <h2>Contactez <span>SALL MAILLOTS</span></h2>
+          <p>Pour une question sur un modèle ou une commande, contactez-nous.</p>
+        </div>
+
+        <div class="contact-grid">
+
+          <a class="contact-card reveal" href="https://wa.me/221779872822" target="_blank" rel="noopener">
+            <span class="contact-icon"><i class="bi bi-whatsapp"></i></span>
+            <h3>WhatsApp</h3>
+            <p>+221 77 987 28 22</p>
+            <span class="contact-action">Nous écrire <i class="bi bi-arrow-up-right"></i></span>
+          </a>
+
+          <a class="contact-card reveal" href="https://www.instagram.com/mouhamad__sall/" target="_blank" rel="noopener">
+            <span class="contact-icon"><i class="bi bi-instagram"></i></span>
+            <h3>Instagram</h3>
+            <p>@mouhamad__sall</p>
+            <span class="contact-action">Voir le profil <i class="bi bi-arrow-up-right"></i></span>
+          </a>
+
+          <a class="contact-card reveal" href="mailto:mouhamadsall2024@gmail.com">
+            <span class="contact-icon"><i class="bi bi-envelope"></i></span>
+            <h3>E-mail</h3>
+            <p>mouhamadsall2024@gmail.com</p>
+            <span class="contact-action">Envoyer un e-mail <i class="bi bi-arrow-up-right"></i></span>
+          </a>
+
+          <div class="contact-card reveal">
+            <span class="contact-icon"><i class="bi bi-geo-alt"></i></span>
+            <h3>Localisation</h3>
+            <p>Yeumbeul, Dakar, Sénégal</p>
+            <span class="contact-action">Notre boutique</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="#accueil" class="logo footer-logo" aria-label="SALL MAILLOTS - Accueil">
+        <span class="logo-mark">
+          <span>S</span>
+          <span class="logo-slash">/</span>
+          <span>M</span>
+        </span>
+       
+      </a>
+
+      <p>La passion du football se porte aussi.</p>
+
+      <div class="footer-socials">
+        <a href="https://wa.me/221779872822" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+        <a href="https://www.instagram.com/mouhamad__sall/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="mailto:mouhamadsall2024@gmail.com" aria-label="E-mail"><i class="bi bi-envelope"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© <span id="currentYear"></span> SALL MAILLOTS. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bouton WhatsApp flottant -->
+  <a href="https://wa.me/221779872822" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contacter SALL MAILLOTS sur WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <!-- ============================================
+       MODALE ADMIN : GESTION DE LA COLLECTION
+       ============================================ -->
+  <div class="admin-modal" id="adminModal" hidden>
+    <div class="admin-modal-backdrop" id="adminModalBackdrop"></div>
+    <div class="admin-modal-content" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+      <div class="admin-modal-header">
+        <h2 id="adminModalTitle"><i class="bi bi-gear"></i> Gestion de la collection</h2>
+        <button class="admin-close" id="adminClose" type="button" aria-label="Fermer">
+          <i class="bi bi-x-lg"></i>
+        </button>
+      </div>
+
+      <div class="admin-modal-body">
+
+        <!-- Formulaire d'ajout / modification -->
+        <form class="admin-form" id="adminForm">
+          <h3 id="adminFormTitle">Ajouter un maillot</h3>
+          <input type="hidden" id="adminProductIndex" value="-1">
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="adminName">Nom du maillot *</label>
+              <input type="text" id="adminName" placeholder="Ex : Real Madrid" required>
+            </div>
+
+            <div class="form-group">
+              <label for="adminCategory">Catégorie *</label>
+              <select id="adminCategory" required>
+                <option value="club">Club</option>
+                <option value="selection">Sélection nationale</option>
+                <option value="retro">Rétro</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="adminPrice">Prix (FCFA) *</label>
+              <input type="number" id="adminPrice" min="0" step="500" placeholder="15000" required>
+            </div>
+
+            <div class="form-group">
+              <label for="adminBadge">Badge</label>
+              <input type="text" id="adminBadge" placeholder="Club, Sélection, Rétro...">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="adminImageUrl">URL de l'image</label>
+            <input type="url" id="adminImageUrl" placeholder="https://exemple.com/maillot.jpg">
+            <small class="form-hint">Collez l'URL d'une image en ligne (jpg, png, webp...).</small>
+          </div>
+
+          <div class="form-group">
+            <label for="adminImageFile">Ou uploader une image depuis votre appareil</label>
+            <input type="file" id="adminImageFile" accept="image/*">
+            <small class="form-hint">L'image sera convertie et stockée localement dans le navigateur.</small>
+          </div>
+
+          <div class="admin-image-preview" id="adminImagePreview">
+            <span>Aucune image sélectionnée</span>
+          </div>
+
+          <div class="admin-form-actions">
+            <button type="submit" class="btn btn-primary" id="adminSaveBtn">
+              <i class="bi bi-check-lg"></i> Enregistrer
+            </button>
+            <button type="button" class="btn btn-outline" id="adminResetBtn">
+              Réinitialiser
+            </button>
+          </div>
+        </form>
+
+        <!-- Liste des produits existants -->
+        <div class="admin-list-wrap">
+          <div class="admin-list-header">
+            <h3>Maillots existants</h3>
+            <div class="admin-list-actions">
+              <button type="button" class="admin-mini-btn" id="adminExportBtn" title="Exporter en JSON">
+                <i class="bi bi-download"></i> Exporter
+              </button>
+              <label class="admin-mini-btn" title="Importer un JSON">
+                <i class="bi bi-upload"></i> Importer
+                <input type="file" id="adminImportInput" accept="application/json" hidden>
+              </label>
+              <button type="button" class="admin-mini-btn admin-mini-danger" id="adminResetAllBtn" title="Réinitialiser la collection">
+                <i class="bi bi-arrow-counterclockwise"></i> Réinitialiser
+              </button>
+            </div>
+          </div>
+
+          <div class="admin-list" id="adminList"></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
